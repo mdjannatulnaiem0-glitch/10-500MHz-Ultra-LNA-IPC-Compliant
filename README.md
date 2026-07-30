@@ -108,3 +108,18 @@ This is an industry-standard PCB project designed strictly following IPC guideli
 * `/Schematic` - PDF and Source Schematic files.
 * `/Layout` - PCB design source files.
 * `/Manufacturing` - Gerber files, Bill of Materials (BOM), and Pick & Place files.
+
+## 🛠️ PCB Design & Manufacturing Specifications (IPC Standards)
+
+This project has been designed strictly following international IPC guidelines to ensure high reliability and manufacturability (DFM).
+
+| Parameter | Specification | Compliance Standard |
+| :--- | :--- | :--- |
+| **Base Material** | FR-4 (High Tg preferred for RF) | IPC-4101 |
+| **Layer Stackup** | 2-Layer / 4-Layer | IPC-2221A |
+| **Copper Thickness** | 1 oz (35 µm) Outer Layers | IPC-2152 |
+| **Min Trace Width/Spacing** | 8 mils / 8 mils | IPC-2221 |
+| **RF Impedance Control** | 50 Ω ± 10% (Coplanar Waveguide) | IPC-2152 |
+| **Target Temp Rise ($\Delta T$)**| 10°C at max load | IPC-2221 |
+| **SMD Footprints** | Land Pattern Class B (Nominal) | IPC-7351B |
+| **Surface Finish** | ENIG (Gold) - Recommended for RF | IPC-A-610 |
